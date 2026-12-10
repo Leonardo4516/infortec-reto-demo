@@ -69,6 +69,26 @@ Si un dato no está publicado en el sitio web, el sistema lo indica explícitame
 
 ---
 
+### 6. El Bot de Telegram en acción (`demo/bot.py`)
+El bot atiende en lenguaje natural sin comandos obligatorios, conectándose en tiempo real con el motor RAG (`demo/rag.py`) y la API del panel (`demo/app.py`):
+
+> **Aspirante:** *"¿Qué documentos piden para el bachiller por ciclos?"*  
+> **Bot (`intención: pregunta` · `modo: gemini`):**  
+> ¡Hola! Con gusto te comparto los documentos necesarios para legalizar la matrícula del bachillerato por ciclos:
+> 1. 2 fotos de 3x4.
+> 2. Copia del documento de identidad ampliado al 150%.
+> 3. Copia del documento de identidad de los padres ampliado al 150%.
+> 4. Copia del carné de salud (EPS, Sisbén o el documento que manejen).
+> 5. Certificados originales con notas desde 5° hasta el último grado aprobado (no se aceptan boletines).
+>
+> *Fuentes: `infortecr.edu.co/bachiller-academico-por-ciclos/`, `infortecr.edu.co/ecuelas-de-formacion-laboral/`*
+
+> **Aspirante:** *"Quiero agendar una asesoría mañana a las 3 pm"*  
+> **Bot (`intención: agendar` · `2026-12-11 15:00`):**  
+> Verifica disponibilidad en `/api/asesorias/libres`, registra la cita (`ASE-XXX`), la refleja de inmediato en el **Calendario** y **Asesorías** del panel, y programa recordatorios automáticos con `JobQueue`.
+
+---
+
 ## Cómo se conecta todo
 
 ```mermaid
