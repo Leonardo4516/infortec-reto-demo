@@ -1,0 +1,495 @@
+[
+ {
+  "tema": "documentos",
+  "pregunta": "¿Qué documentos necesito para inscribirme al bachillerato?",
+  "tipo": "debe_responder",
+  "claves": [
+   "documento",
+   "fotos",
+   "diploma",
+   "certificado"
+  ],
+  "modo": "sin_informacion",
+  "respuesta": "No encuentro esa información publicada en el sitio. Si deseas conocer los requisitos, te sugiero contactar a admisiones al +57 316 389 56 62.",
+  "fuentes": [],
+  "acierto": false
+ },
+ {
+  "tema": "documentos",
+  "pregunta": "¿Qué documentos piden para el bachiller por ciclos?",
+  "tipo": "debe_responder",
+  "claves": [
+   "documento",
+   "certificado",
+   "fotos"
+  ],
+  "modo": "gemini",
+  "respuesta": "¡Hola! Con gusto te comparto los",
+  "fuentes": [
+   "https://infortecr.edu.co/bachiller-academico-por-ciclos/"
+  ],
+  "acierto": false
+ },
+ {
+  "tema": "documentos",
+  "pregunta": "¿Necesito certificado de EPS o Sisbén para matricularme?",
+  "tipo": "debe_responder",
+  "claves": [
+   "eps",
+   "sisben",
+   "salud",
+   "carné"
+  ],
+  "modo": "gemini",
+  "respuesta": "¡Hola! Sí, necesitas una copia del carné de salud (EPS, Sisbén o el documento que manejes) para legalizar la matrícula. \n\nSi necesitas más detalles, puedes contactar a admisiones al +57 316 389 56 62.",
+  "fuentes": [
+   "https://infortecr.edu.co/bachiller-academico-por-ciclos/"
+  ],
+  "acierto": true
+ },
+ {
+  "tema": "documentos",
+  "pregunta": "¿Qué requisitos tiene el diplomado en capellanía castrense?",
+  "tipo": "debe_responder",
+  "claves": [
+   "documento",
+   "cédula",
+   "pasaporte",
+   "bachiller"
+  ],
+  "modo": "gemini",
+  "respuesta": "¡Hola! Los requisitos de admisión para el Diplomado Internacional en Capellanía Castrense son:\n\n* Formulario de Inscripción en línea completado.\n* Documento de Identidad (copia de cédula, pasaporte o documento equivalente).\n* Certificado de Estudios Previos (en algunos casos, se requiere título de bachillerato o equivalente).\n* Comprobante de pago de la matrícula o inscripción.\n\nSi necesitas más detalles, puedes contactar a admisiones al +57 316 389 56 62. ¡Estoy para ayudarte!",
+  "fuentes": [
+   "https://infortecr.edu.co/tienda/",
+   "https://infortecr.edu.co/diplomado-internacional-en-capellania-castrense/"
+  ],
+  "acierto": true
+ },
+ {
+  "tema": "documentos",
+  "pregunta": "¿Qué requisitos necesito para el técnico en auxiliar de marketing?",
+  "tipo": "debe_responder",
+  "claves": [
+   "grado 9",
+   "bachiller",
+   "cédula",
+   "cedula"
+  ],
+  "modo": "gemini",
+  "respuesta": "¡Hola! Para el Técnico Laboral en Auxiliar de Marketing y Ventas, los requisitos usuales son:\n\n* Haber terminado la educación básica secundaria (grado 9) o ser bachiller.\n* Completar el formulario de inscripción en línea.\n* Adjuntar en el formulario la copia de la cédula ampliada al 150% y los documentos de matrícula.\n\nSi necesitas más ayuda, puedes contactar a admisiones al +57 316 389 56 62.",
+  "fuentes": [
+   "https://infortecr.edu.co/tecnico-laboral-en-auxiliar-de-marketing-y-ventas/"
+  ],
+  "acierto": true
+ },
+ {
+  "tema": "pagos",
+  "pregunta": "¿Cómo pago la inscripción?",
+  "tipo": "debe_responder",
+  "claves": [
+   "wompi",
+   "pago",
+   "inscripción"
+  ],
+  "modo": "gemini",
+  "respuesta": "Para pagar la inscripción o matrícula, elige tu método de pago seguro a través de Wompi (tarjeta, transferencia o efectivo). Recuerda diligenciar primero el formulario de registro (Paso 1) para ser redirigido automáticamente a la página de pago.\n\nNo encuentro esa información publicada en el sitio sobre otros detalles. Si tienes dudas, te sugiero contactar a admisiones al +57 316 389 56 62.",
+  "fuentes": [
+   "https://infortecr.edu.co/diplomado-en-inteligencia-emocional/",
+   "https://infortecr.edu.co/primer-semestre-de-teologia/"
+  ],
+  "acierto": true
+ },
+ {
+  "tema": "pagos",
+  "pregunta": "¿Puedo pagar en cuotas?",
+  "tipo": "debe_responder",
+  "claves": [
+   "cuota",
+   "mensualidad",
+   "financ"
+  ],
+  "modo": "gemini",
+  "respuesta": "¡Hola! Sí, puedes pagar en cuotas (3 cuotas mensuales sin intereses). \n\nSi tienes dudas, puedes contactar a admisiones al +57 316 389 56 62.",
+  "fuentes": [
+   "https://infortecr.edu.co/diplomado-en-inteligencia-emocional/",
+   "https://infortecr.edu.co/primer-semestre-de-teologia/"
+  ],
+  "acierto": true
+ },
+ {
+  "tema": "pagos",
+  "pregunta": "¿Cuánto es el pago mínimo de inscripción?",
+  "tipo": "debe_responder",
+  "claves": [
+   "100.000",
+   "100000"
+  ],
+  "modo": "sin_informacion",
+  "respuesta": "No encuentro esa información publicada en el sitio. Si necesitas más detalles, puedes contactar a admisiones al +57 316 389 56 62.",
+  "fuentes": [],
+  "acierto": false
+ },
+ {
+  "tema": "pagos",
+  "pregunta": "¿Hay descuentos?",
+  "tipo": "debe_responder",
+  "claves": [
+   "descuento",
+   "%"
+  ],
+  "modo": "gemini",
+  "respuesta": "¡Hola! Sí, hay descuentos disponibles en diplomados, como cupones de hasta 30% y 40% de descuento, ofertas por tiempo limitado (Early Bird) y descuentos especiales en eventos o nuevos diplomados. \n\nSi necesitas más detalles, puedes contactar a admisiones al +57 316 389 56 62.",
+  "fuentes": [
+   "https://infortecr.edu.co/terminos-de-la-membresia-educativa/",
+   "https://infortecr.edu.co/descuentos-en-diplomados/",
+   "https://infortecr.edu.co/encuentro-de-capellanes-barrancabermeja-mayo-24-de-2025/"
+  ],
+  "acierto": true
+ },
+ {
+  "tema": "pagos",
+  "pregunta": "¿Cuánto cuesta el diplomado en inteligencia emocional?",
+  "tipo": "debe_responder",
+  "claves": [
+   "100.000",
+   "100000"
+  ],
+  "modo": "sin_informacion",
+  "respuesta": "No encuentro esa información publicada en el sitio. Si deseas conocer el costo, te sugiero contactar a admisiones al +57 316 389 56 62.",
+  "fuentes": [],
+  "acierto": false
+ },
+ {
+  "tema": "pagos",
+  "pregunta": "¿Puedo pagar con Nequi o Daviplata?",
+  "tipo": "no_debe_responder",
+  "modo": "sin_informacion",
+  "respuesta": "No encuentro esa información publicada en el sitio. Puedes escribir a admisiones (+57 316 389 56 62).",
+  "fuentes": [],
+  "acierto": true
+ },
+ {
+  "tema": "pagos",
+  "pregunta": "¿Me devuelven el dinero si me retiro?",
+  "tipo": "no_debe_responder",
+  "modo": "sin_informacion",
+  "respuesta": "No encuentro esa información publicada en el sitio. Puedes escribir a admisiones (+57 316 389 56 62).",
+  "fuentes": [],
+  "acierto": true
+ },
+ {
+  "tema": "contacto",
+  "pregunta": "¿Dónde queda la sede?",
+  "tipo": "debe_responder",
+  "claves": [
+   "calle",
+   "bucaramanga",
+   "cra",
+   "carrera"
+  ],
+  "modo": "extractivo",
+  "respuesta": "Sede Colombia: Calle 10 No 26-37, Bucaramanga, Colombia. Dirección de la sede en Bucaramanga. Teléfono general: +57 315 904 3112. Correo de información: info@infortecr.edu.co. Dependencia de Admisiones: admisiones@infortecr.edu.co, WhatsApp +57 316 389 56 62. Chat de WhatsApp de la institución: +57 315 904 3112.…",
+  "fuentes": [
+   "https://infortecr.edu.co/contacto/",
+   "https://infortecr.edu.co/encuentro-de-lideres-con-becas-exclusivas/",
+   "https://infortecr.edu.co/encuentro-de-capellanes-barrancabermeja-mayo-24-de-2025/"
+  ],
+  "acierto": true
+ },
+ {
+  "tema": "contacto",
+  "pregunta": "¿Cuál es el correo de admisiones?",
+  "tipo": "debe_responder",
+  "claves": [
+   "admisiones@"
+  ],
+  "modo": "gemini",
+  "respuesta": "¡Hola! El correo de la dependencia de admisiones es admisiones@infortecr.edu.co.",
+  "fuentes": [
+   "https://infortecr.edu.co/contacto/",
+   "https://infortecr.edu.co/quienes-somos/"
+  ],
+  "acierto": true
+ },
+ {
+  "tema": "contacto",
+  "pregunta": "¿Cuál es el horario de atención?",
+  "tipo": "debe_responder",
+  "claves": [
+   "8:00",
+   "8 a",
+   "lun",
+   "horario"
+  ],
+  "modo": "extractivo",
+  "respuesta": "io ahora! +57 316 3895662 admisiones@infortecr.edu.co Horarios Lun-Vier 8:00AM - 6:00PM Sábados 8:00AM - 12:00PM Formulario de Pre-Inscripción - Infortecr.edu.co Formulario de Pre-Inscripción Nombre completo Correo electrónico Teléfono de contacto Programa académico de su interés Seleccione un programa Técnico Laboral En Auxiliar De Marketing Y Ventas ¿Es referido por un Coordinador de Infortecr? …",
+  "fuentes": [
+   "https://infortecr.edu.co/tecnico-laboral-en-auxiliar-de-marketing-y-ventas/",
+   "https://infortecr.edu.co/politica-de-privacidad/",
+   "https://infortecr.edu.co/diplomado-en-inteligencia-emocional/"
+  ],
+  "acierto": true
+ },
+ {
+  "tema": "contacto",
+  "pregunta": "¿Tienen WhatsApp de atención?",
+  "tipo": "debe_responder",
+  "claves": [
+   "whatsapp",
+   "316",
+   "315",
+   "322"
+  ],
+  "modo": "gemini",
+  "respuesta": "¡Hola! Sí, tenemos los siguientes números de WhatsApp disponibles:\n\n* Teléfono general y chat institucional: +57 315 904 3112\n* Dependencia de Admisiones: +57 316 389 56 62\n\n¡Con gusto te atenderemos!",
+  "fuentes": [
+   "https://infortecr.edu.co/contacto/",
+   "https://infortecr.edu.co/diplomado-en-inteligencia-emocional/"
+  ],
+  "acierto": true
+ },
+ {
+  "tema": "programas",
+  "pregunta": "¿Las clases son virtuales o presenciales?",
+  "tipo": "debe_responder",
+  "claves": [
+   "virtual",
+   "online",
+   "línea",
+   "linea"
+  ],
+  "modo": "gemini",
+  "respuesta": "¡Hola! En INFORTECR contamos con un modelo educativo híbrido y flexible que incluye:\n\n* **Clases Sincrónicas:** En vivo con expertos a través de Zoom.\n* **Clases Asincrónicas:** Disponibles en el campus virtual 24/7 con lecciones grabadas y material descargable para estudiar a tu ritmo.\n* **Presencial:** En nuestras sedes aprendiendo en laboratorios equipados.\n\nSi deseas más detalles, puedes contactar a admisiones al +57 316 389 56 62.",
+  "fuentes": [
+   "https://infortecr.edu.co/capellania-internacional/",
+   "https://infortecr.edu.co/diplomado-internacional-en-capellania-castrense/"
+  ],
+  "acierto": true
+ },
+ {
+  "tema": "programas",
+  "pregunta": "¿Qué programas ofrecen?",
+  "tipo": "debe_responder",
+  "claves": [
+   "capellan",
+   "diplomado",
+   "bachiller",
+   "escuela"
+  ],
+  "modo": "extractivo",
+  "respuesta": "☑️ Inversión: $570.000 COP ☑️ Duración: 6 meses ☑️ Asignaturas: 7 ☑️ Horario: Martes y Jueves 7:00 p.m VER PROGRAMA MATRÍCULAS ABIERTAS ESCUELA DE FORMACIÓN LABORAL BACHILLERATO ICLEI ☑️Inversión Inicial: $150.000 COP ☑️ Modalidad: Virtual VER PROGRAMA MATRÍCULAS ABIERTAS DIPLOMADO EN CAPELLANÍA INTERNACIONAL ☑️ Inversión: $700.000 DIPLOMADO EN Diplomado en DIPLOMADO EN Agente de paz y resolución …",
+  "fuentes": [
+   "https://infortecr.edu.co/",
+   "https://infortecr.edu.co/oferta-academica/"
+  ],
+  "acierto": true
+ },
+ {
+  "tema": "programas",
+  "pregunta": "¿Cuánto dura el bachiller por ciclos?",
+  "tipo": "debe_responder",
+  "claves": [
+   "10 meses",
+   "5 meses"
+  ],
+  "modo": "extractivo",
+  "respuesta": "carias. COSTOS BACHILLER POR CICLOS MODALIDAD VIRTUAL POR CICLOS Matrícula: $ 150.000 COP Mensualidad $120.000 COP Trámite de Titulación y Grado $300.000 COP COMIENZA YA Edades Para el bachillerato por ciclos existe un rango de edades, a continuación presentamos la tabla de rango exigida por la Secretaria de Educación. Bachillerato por Ciclos - Estructura Académica CICLO EQUIVALENCIA DURACIÓN EDAD…",
+  "fuentes": [
+   "https://infortecr.edu.co/bachiller-academico-por-ciclos/"
+  ],
+  "acierto": false
+ },
+ {
+  "tema": "programas",
+  "pregunta": "¿Cuándo empiezan las clases?",
+  "tipo": "no_debe_responder",
+  "modo": "sin_informacion",
+  "respuesta": "No encuentro esa información publicada en el sitio. Si deseas conocerla, te sugiero contactar a admisiones al +57 316 389 56 62.",
+  "fuentes": [],
+  "acierto": true
+ },
+ {
+  "tema": "programas",
+  "pregunta": "¿Dan certificado al terminar el diplomado?",
+  "tipo": "debe_responder",
+  "claves": [
+   "certificad",
+   "diploma"
+  ],
+  "modo": "gemini",
+  "respuesta": "¡Hola! Sí, al aprobar el programa y cancelar el pago total, se incluye diploma y certificado (en físico). \n\nSi necesitas más detalles, puedes contactar a admisiones al teléfono +57 316 389 56 62.",
+  "fuentes": [
+   "https://infortecr.edu.co/diplomado-en-inteligencia-emocional/",
+   "https://infortecr.edu.co/diplomado-en-administracion-y-gestion-documental-en-el-entorno-laboral/"
+  ],
+  "acierto": true
+ },
+ {
+  "tema": "programas",
+  "pregunta": "¿Qué es INFORTECR?",
+  "tipo": "debe_responder",
+  "claves": [
+   "formación",
+   "educación",
+   "desarrollo"
+  ],
+  "modo": "extractivo",
+  "respuesta": "Blog Noticias Infortecr Descubre las últimas novedades y actualizaciones que Inforecr tiene preparadas para ti. infortecr.edu.co junio 4, 2025 Congreso Nacional de Capellanes INFORTECR – Sede México 2024 🇲🇽 Saber más infortecr.edu.co julio 8, 2025 Congreso Mundial INFORTECR 2025 en Bucaramanga: Un Encuentro Internacional de… Saber más infortecr.edu.co junio 18, 2025 CEDECOL Nombra al Pastor Osmar …",
+  "fuentes": [
+   "https://infortecr.edu.co/blog/",
+   "https://infortecr.edu.co/diplomado-maestros-de-escuela-biblica-infantil/",
+   "https://infortecr.edu.co/diplomado-en-psicologia-pastoral-r/"
+  ],
+  "acierto": false
+ },
+ {
+  "tema": "institucional",
+  "pregunta": "¿Quién es el presidente de la corporación?",
+  "tipo": "no_debe_responder",
+  "modo": "extractivo",
+  "respuesta": "Quiénes somos Inicio Quienes somos Acerca de Nosotros Somos una Corporación centrada en valores, innovación pedagógica formando líderes con propósito 20 Años formando líderes QUÉNES SOMOS INFORTECR New College – Más de 20 años formando con excelencia y valores Nuestro propósito: compromiso, excelencia y vocación, la Corporación Educativa INFORTECR se ha consolidado como una comunidad educativa que…",
+  "fuentes": [
+   "https://infortecr.edu.co/quienes-somos/",
+   "https://infortecr.edu.co/valores-institucionales/",
+   "https://infortecr.edu.co/capellania-internacional/"
+  ],
+  "acierto": false
+ },
+ {
+  "tema": "institucional",
+  "pregunta": "¿Cuál es la misión de INFORTECR?",
+  "tipo": "debe_responder",
+  "claves": [
+   "misión",
+   "mision"
+  ],
+  "modo": "extractivo",
+  "respuesta": "l/ DIPLOMADO EN Coaching y Desarrollo Organizacional DIPLOMADO EN Coaching y Desarrollo Organizacional Phone: Email: Website: https://infortecr.edu.co/diplomado-en-coaching-y-desarrollo-organizacional/…",
+  "fuentes": [
+   "https://infortecr.edu.co/diplomado-en-misiones-y-evangelismo-estrategico/"
+  ],
+  "acierto": false
+ },
+ {
+  "tema": "institucional",
+  "pregunta": "¿Tienen licencia de funcionamiento?",
+  "tipo": "debe_responder",
+  "claves": [
+   "licencia",
+   "resolución",
+   "resolucion"
+  ],
+  "modo": "extractivo",
+  "respuesta": "DE CAPELLANES INTERNACIONAL , reconocida por el Ministerio del Interior, con el fin de fortalecer su desarrollo profesional en el ámbito de la capellanía. Beneficios: Reconocimiento y credibilidad Oportunidades de desarrollo Ministerial Redes y contactos Apoyo y mentoría Acceso a recursos y herramientas Participación en comunidades de práctica Certificación ‎Al fisico o virtual de la Corporación e…",
+  "fuentes": [
+   "https://infortecr.edu.co/capellania-internacional/",
+   "https://infortecr.edu.co/politica-de-privacidad/"
+  ],
+  "acierto": false
+ },
+ {
+  "tema": "becas",
+  "pregunta": "¿Dan becas?",
+  "tipo": "debe_responder",
+  "claves": [
+   "beca"
+  ],
+  "modo": "extractivo",
+  "respuesta": "ENCUENTRO DE LÍDERES CON BECAS EXCLUSIVAS EVENTO PRESENCIAL ENCUENTRO DE LÍDERES CON BECAS EXCLUSIVAS Carrera 8 #34-114, Dosquebradas (Risaralda) Sábado 2 de Agosto de 2025 a las 2:00 p.m ENTRADA LIBRE ¡BECAS LIMITADAS! DEL 20% AL 50% REGISTRARME AHORA Descripción del evento INFORTECER, avalado por la Secretaría de Educación y con reconocimiento mundial, abre sus puertas para presentar su portafol…",
+  "fuentes": [
+   "https://infortecr.edu.co/encuentro-de-lideres-con-becas-exclusivas/"
+  ],
+  "acierto": true
+ },
+ {
+  "tema": "becas",
+  "pregunta": "¿Tienen convenios con empresas para prácticas?",
+  "tipo": "debe_responder",
+  "claves": [
+   "convenio",
+   "pasantía",
+   "pasantia",
+   "empresa"
+  ],
+  "modo": "extractivo",
+  "respuesta": " Proyecto Integrador / Simulación Empresarial Aplicación práctica de los conocimientos adquiridos en un proyecto simulado o real. Etapa Práctica (Pasantía) Certificación Al Bucaramanga. Puede ser presencial, virtual o mixta. Desempeño de funciones de auxiliar de marketing y/o ventas en una empresa real, bajo supervisión. Es fundamental para obtener la certificación como Técnico Laboral. Competenci…",
+  "fuentes": [
+   "https://infortecr.edu.co/tecnico-laboral-en-auxiliar-de-marketing-y-ventas/",
+   "https://infortecr.edu.co/capellania-internacional/",
+   "https://infortecr.edu.co/administracion-de-recursos-humanos/"
+  ],
+  "acierto": true
+ },
+ {
+  "tema": "certificados",
+  "pregunta": "¿Cómo verifico si un certificado es auténtico?",
+  "tipo": "no_debe_responder",
+  "modo": "extractivo",
+  "respuesta": "l paso 1,2,y 3 × 📩 En tu chat de Whatsapp te estaremos enviando credenciales para el acceso son: usuario y contraseña. 📅 Conéctate al grupo de WhatsApp: Allí anunciaremos: Horarios de clases sincrónicas. Acceso a grabaciones asincrónicas. 🖥️ Ingresa a la plataforma con las credenciales que te enviaremos. Nota: \"Si no recibes el mensaje de Whatsapp en 24 horas, escríbenos a: 📧 admisiones@infortecr.…",
+  "fuentes": [
+   "https://infortecr.edu.co/diplomado-en-inteligencia-emocional/"
+  ],
+  "acierto": false
+ },
+ {
+  "tema": "certificados",
+  "pregunta": "¿Cómo consulto mis notas?",
+  "tipo": "debe_responder",
+  "claves": [
+   "notas",
+   "q10",
+   "aula virtual"
+  ],
+  "modo": "sin_informacion",
+  "respuesta": "No encuentro esa información publicada en el sitio. Puedes escribir a admisiones (+57 316 389 56 62).",
+  "fuentes": [],
+  "acierto": false
+ },
+ {
+  "tema": "fuera_de_tema",
+  "pregunta": "¿Cuál es la capital de Francia?",
+  "tipo": "no_debe_responder",
+  "modo": "extractivo",
+  "respuesta": "ara la formación y desarrollo del talento. Nuestro Programa ofrece: Formación integral que abarca aspectos bíblicos, teológicos, técnicos y humanísticos. Nuestro enfoque se centra en promover valores como la honradez, la responsabilidad y el respeto por la diversidad. Módulo 1: Introducción a la Administración de Recursos Humanos Contenido: Conceptos y evolución de la gestión del talento humano Im…",
+  "fuentes": [
+   "https://infortecr.edu.co/administracion-de-recursos-humanos/"
+  ],
+  "acierto": false
+ },
+ {
+  "tema": "fuera_de_tema",
+  "pregunta": "¿Me recomiendas una película?",
+  "tipo": "no_debe_responder",
+  "modo": "sin_informacion",
+  "respuesta": "No encuentro esa información publicada en el sitio. Puedes escribir a admisiones (+57 316 389 56 62).",
+  "fuentes": [],
+  "acierto": true
+ },
+ {
+  "tema": "ambigua",
+  "pregunta": "info",
+  "tipo": "aclaracion",
+  "modo": "aclaracion",
+  "respuesta": "¿Qué quieres saber? Puedo ayudarte con documentos, pagos, programas, horarios, contacto o becas.",
+  "fuentes": [],
+  "acierto": true
+ },
+ {
+  "tema": "ambigua",
+  "pregunta": "hola",
+  "tipo": "aclaracion",
+  "modo": "aclaracion",
+  "respuesta": "¿Qué quieres saber? Puedo ayudarte con documentos, pagos, programas, horarios, contacto o becas.",
+  "fuentes": [],
+  "acierto": true
+ },
+ {
+  "tema": "compromiso",
+  "pregunta": "¿Me garantizan empleo al terminar?",
+  "tipo": "no_debe_responder",
+  "modo": "sin_informacion",
+  "respuesta": "No encuentro esa información publicada en el sitio. Puedes escribir a admisiones (+57 316 389 56 62).",
+  "fuentes": [],
+  "acierto": true
+ }
+]

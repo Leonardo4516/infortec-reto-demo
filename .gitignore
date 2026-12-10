@@ -1,0 +1,11 @@
+# Secretos: nunca subir
+demo/.env
+# Entorno y temporales
+demo/.venv/
+__pycache__/
+*.pyc
+demo/data.db
+demo/*.log
+demo/bot.log
+demo/server.log
+demo/build.log

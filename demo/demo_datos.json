@@ -1,0 +1,10 @@
+[
+  {"titulo": "Fechas de inicio (demo)", "texto": "Las cohortes de los programas de INFORTECR inician cada mes. La próxima fecha de inicio del diplomado en capellanía es el 15 de enero de 2027. Las clases de bachillerato por ciclos inician el primer lunes de febrero de 2027."},
+  {"titulo": "Duración de diplomados (demo)", "texto": "Los diplomados de INFORTECR duran entre 3 y 6 meses, con clases en línea en vivo los sábados por la mañana y material disponible en la plataforma."},
+  {"titulo": "Presidencia (demo)", "texto": "El presidente de la corporación INFORTECR es el doctor Carlos Ejemplo, quien acompaña la dirección académica de los programas de formación."},
+  {"titulo": "Certificados (demo)", "texto": "Para verificar un certificado, escribe a admisiones con tu número de documento y el programa cursado. En el segundo semestre de 2027 se habilitará la verificación en línea desde la página."},
+  {"titulo": "Devoluciones (demo)", "texto": "Si te retiras antes de iniciar el programa, se devuelve el 70 % del pago de inscripción. Después del inicio no hay devoluciones, pero puedes congelar tu cupo un semestre."},
+  {"titulo": "Convenios de prácticas (demo)", "texto": "INFORTECR tiene convenios con clínicas odontológicas, hoteles y empresas de seguridad de Bucaramanga para realizar las prácticas de los programas técnicos."},
+  {"titulo": "Becas (demo)", "texto": "INFORTECR ofrece becas del 20 % para egresados y para estudiantes que se inscriben en los primeros 15 días de la convocatoria."},
+  {"titulo": "Modalidad de clases (demo)", "texto": "Las clases son en línea y en vivo. Algunos programas técnicos incluyen prácticas presenciales en las sedes aliadas."}
+]

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel INFORTECR · Demo</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="logo">IR</span>
+        <div>
+          <strong>INFORTECR</strong>
+          <small>Panel de atención · demo</small>
+        </div>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu">
+        <button class="nav-item activo" data-vista="resumen">Resumen</button>
+        <button class="nav-item" data-vista="consultas">Consultas <span class="badge" id="badgeAlertas" hidden></span></button>
+        <button class="nav-item" data-vista="calendario">Calendario</button>
+        <button class="nav-item" data-vista="asesorias">Asesorías</button>
+        <button class="nav-item" data-vista="asistente">Asistente</button>
+      </nav>
+      <p class="sidebar-pie">Datos ficticios. Canal simulado: Telegram.</p>
+    </aside>
+
+    <main class="contenido">
+      <!-- RESUMEN -->
+      <section class="vista activa" id="vista-resumen">
+        <header class="vista-head"><h1>Resumen</h1><p class="muted">Lo más importante del día</p></header>
+        <div class="kpis" id="kpis"></div>
+        <div class="grid-2">
+          <div class="panel">
+            <h2>Consultas por área</h2>
+            <div id="barrasArea"></div>
+          </div>
+          <div class="panel">
+            <h2>Requieren atención</h2>
+            <ul class="lista-alertas" id="listaAlertas"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONSULTAS -->
+      <section class="vista" id="vista-consultas">
+        <header class="vista-head"><h1>Consultas</h1><p class="muted" id="contador"></p></header>
+        <div class="panel">
+          <div class="filters" id="filtros"></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Código</th><th>Aspirante</th><th>Área</th><th>Avance</th><th>Estado</th><th>Tiempo</th><th></th></tr></thead>
+              <tbody id="cuerpo"></tbody>
+            </table>
+            <p class="vacio" id="vacio" hidden>No hay consultas con este filtro.</p>
+          </div>
+        </div>
+        <div class="panel detalle" id="detalle" hidden></div>
+      </section>
+
+      <!-- CALENDARIO -->
+      <section class="vista" id="vista-calendario">
+        <header class="vista-head"><h1>Calendario de asesorías</h1><p class="muted">Horarios de 9 a 11 h y de 14 a 16 h, de lunes a viernes</p></header>
+        <div class="cal-layout">
+          <div class="panel">
+            <div class="cal-nav">
+              <button class="btn ghost" id="mesAnt">‹</button>
+              <strong id="mesTitulo"></strong>
+              <button class="btn ghost" id="mesSig">›</button>
+            </div>
+            <div class="cal-semana"><span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span></div>
+            <div class="cal-grid" id="calGrid"></div>
+            <div class="leyenda">
+              <span><i class="pt libre"></i>Libre</span>
+              <span><i class="pt agendada"></i>Agendada</span>
+              <span><i class="pt confirmada"></i>Confirmada</span>
+            </div>
+          </div>
+          <div class="panel" id="diaPanel">
+            <h2 id="diaTitulo">Elige un día</h2>
+            <p class="muted">Haz clic en un día hábil para ver y gestionar sus horarios.</p>
+            <div id="horas"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ASESORÍAS -->
+      <section class="vista" id="vista-asesorias">
+        <header class="vista-head"><h1>Asesorías agendadas</h1><p class="muted">Se reservan desde el bot con /asesoria o desde el calendario. El enlace es de demo.</p></header>
+        <div class="panel">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Código</th><th>Aspirante</th><th>Fecha</th><th>Hora</th><th>Estado</th><th>Enlace (demo)</th></tr></thead>
+              <tbody id="asesorias"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ASISTENTE -->
+      <section class="vista" id="vista-asistente">
+        <header class="vista-head"><h1>Asistente de INFORTECR</h1><p class="muted">Responde solo con información publicada en infortecr.edu.co y muestra la fuente.</p></header>
+        <div class="panel chat">
+          <div class="chat-hilo" id="hilo">
+            <div class="burbuja bot">Hola. Pregúntame algo de INFORTECR, por ejemplo: "¿qué documentos pide bachillerato?"</div>
+          </div>
+          <form class="chat-form" id="formPregunta">
+            <input id="pregunta" type="text" placeholder="Escribe tu pregunta…" maxlength="300" required>
+            <button class="btn" type="submit">Preguntar</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
