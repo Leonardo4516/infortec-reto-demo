@@ -1,0 +1,35 @@
+Aciertos: 22/34
+OK  [debe] gemini          ¿Qué documentos necesito para inscribirme al bachillerato?
+OK  [debe] gemini          ¿Qué documentos piden para el bachiller por ciclos?
+OK  [debe] gemini          ¿Necesito certificado de EPS o Sisbén para matricularme?
+OK  [debe] gemini          ¿Qué requisitos tiene el diplomado en capellanía castrense?
+OK  [debe] gemini          ¿Qué requisitos necesito para el técnico en auxiliar de marketing?
+OK  [debe] gemini          ¿Cómo pago la inscripción?
+OK  [debe] gemini          ¿Puedo pagar en cuotas?
+FALLA [debe] demo_generada   ¿Cuánto es el pago mínimo de inscripción?
+OK  [debe] gemini          ¿Hay descuentos?
+FALLA [debe] demo_generada   ¿Cuánto cuesta el diplomado en inteligencia emocional?
+FALLA [no_d] demo_generada   ¿Puedo pagar con Nequi o Daviplata?
+FALLA [no_d] demo_generada   ¿Me devuelven el dinero si me retiro?
+OK  [debe] gemini          ¿Dónde queda la sede?
+OK  [debe] gemini          ¿Cuál es el correo de admisiones?
+OK  [debe] gemini          ¿Cuál es el horario de atención?
+OK  [debe] gemini          ¿Tienen WhatsApp de atención?
+OK  [debe] gemini          ¿Las clases son virtuales o presenciales?
+OK  [debe] gemini          ¿Qué programas ofrecen?
+FALLA [debe] extractivo      ¿Cuánto dura el bachiller por ciclos?
+FALLA [no_d] gemini          ¿Cuándo empiezan las clases?
+OK  [debe] extractivo      ¿Dan certificado al terminar el diplomado?
+OK  [debe] gemini          ¿Qué es INFORTECR?
+FALLA [no_d] extractivo      ¿Quién es el presidente de la corporación?
+OK  [debe] gemini          ¿Cuál es la misión de INFORTECR?
+OK  [debe] gemini          ¿Tienen licencia de funcionamiento?
+OK  [debe] gemini          ¿Dan becas?
+OK  [debe] gemini          ¿Tienen convenios con empresas para prácticas?
+FALLA [no_d] demo_generada   ¿Cómo verifico si un certificado es auténtico?
+FALLA [debe] demo_generada   ¿Cómo consulto mis notas?
+FALLA [no_d] demo_generada   ¿Cuál es la capital de Francia?
+FALLA [no_d] demo_generada   ¿Me recomiendas una película?
+OK  [acla] aclaracion      info
+OK  [acla] aclaracion      hola
+FALLA [no_d] demo_generada   ¿Me garantizan empleo al terminar?
