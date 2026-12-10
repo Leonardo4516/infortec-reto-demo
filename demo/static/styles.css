@@ -431,3 +431,25 @@ body { background: var(--bg); }
 .barra-area .fill { transition: width 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
 .chip { transition: background 0.3s ease, color 0.3s ease; }
 .kpi .valor { transition: color 0.3s ease; }
+
+/* ---------- Barras de desplazamiento en tono oscuro ---------- */
+.filters, .table-wrap, .chat-hilo, .sidebar nav {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+.filters::-webkit-scrollbar, .table-wrap::-webkit-scrollbar, .chat-hilo::-webkit-scrollbar, .sidebar nav::-webkit-scrollbar {
+  height: 6px; width: 6px;
+}
+.filters::-webkit-scrollbar-track, .table-wrap::-webkit-scrollbar-track, .chat-hilo::-webkit-scrollbar-track, .sidebar nav::-webkit-scrollbar-track {
+  background: transparent;
+}
+.filters::-webkit-scrollbar-thumb, .table-wrap::-webkit-scrollbar-thumb, .chat-hilo::-webkit-scrollbar-thumb, .sidebar nav::-webkit-scrollbar-thumb {
+  background: var(--line); border-radius: 999px;
+}
+.filters { background: transparent; }
+.filters::-webkit-scrollbar { height: 0; }
+@media (max-width: 760px) {
+  .filters { scrollbar-width: none; }
+  .filters::-webkit-scrollbar { display: none; }
+  .table-wrap { scrollbar-width: thin; }
+}
