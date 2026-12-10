@@ -181,6 +181,19 @@ def preguntar_demo(pregunta: str, clave: str) -> str:
     return r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
 
 
+TEMAS_INSTITUCION = {
+    "infortecr", "infortec", "programa", "diplomado", "bachiller", "bachillerato", "pago", "pagar", "inscrib", "inscripcion",
+    "matricul", "documento", "requisito", "curso", "clase", "asesor", "asesoria", "sede", "horario", "certificado",
+    "beca", "convenio", "cuota", "nota", "carrera", "capellan", "tecnico", "escuela", "contacto", "admision",
+    "estudiant", "descuento", "licencia", "presidente", "director", "rector", "ubicacion", "direccion", "devolu", "retiro", "cancel", "verific", "valid", "parqueadero", "espacio", "empleo", "garantiz", "queda", "quien", "cuanto",  "mision", "vision", "whatsapp", "virtual", "presencial", "egresad", "precio", "costo", "cuesta",
+}
+
+
+def es_de_la_institucion(pregunta: str) -> bool:
+    texto = " ".join(normalizar(pregunta))
+    return any(t in texto for t in TEMAS_INSTITUCION) or "infortecr" in pregunta.lower()
+
+
 def responder(pregunta: str) -> dict:  # noqa: D401
     """Devuelve respuesta, fuentes y el modo usado (gemini, extractivo, sin_informacion o aclaracion)."""
     if not CORPUS.exists():
@@ -190,6 +203,13 @@ def responder(pregunta: str) -> dict:  # noqa: D401
             "respuesta": "¿Qué quieres saber? Puedo ayudarte con documentos, pagos, programas, horarios, contacto o becas.",
             "fuentes": [],
             "modo": "aclaracion",
+        }
+    if not es_de_la_institucion(pregunta):
+        return {
+            "respuesta": "Solo puedo ayudarte con temas de INFORTECR: programas, documentos, pagos, horarios, becas o asesorías. ¿Qué te gustaría saber de la institución?",
+            "fuentes": [],
+            "modo": "fuera_de_tema",
+            "origen": None,
         }
     encontrados = cargar().buscar(pregunta, k=5)
     if not encontrados:
